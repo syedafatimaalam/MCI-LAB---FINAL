@@ -111,8 +111,8 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    char data[]="Hello World!\r\n";
-    HAL_UART_Transmit(&huart1,(uint8_t*)data,strlen(data),1000); 
+    char name[]="Hello World!\r\n";
+    HAL_UART_Transmit(&huart1,(uint8_t*)name,strlen(name),1000); 
     HAL_Delay(1000);
 
   }
